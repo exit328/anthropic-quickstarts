@@ -5,7 +5,7 @@ echo "starting vnc"
     -forever \
     -shared \
     -wait 50 \
-    -rfbport 5900 \
+    -rfbport 5901 \
     -nopw \
     2>/tmp/x11vnc_stderr.log) &
 
@@ -14,7 +14,7 @@ x11vnc_pid=$!
 # Wait for x11vnc to start
 timeout=10
 while [ $timeout -gt 0 ]; do
-    if netstat -tuln | grep -q ":5900 "; then
+    if netstat -tuln | grep -q ":5901 "; then
         break
     fi
     sleep 1

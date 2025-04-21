@@ -3,7 +3,7 @@ echo "starting noVNC"
 
 # Start noVNC with explicit websocket settings
 /opt/noVNC/utils/novnc_proxy \
-    --vnc localhost:5900 \
+    --vnc localhost:5901 \
     --listen 6080 \
     --web /opt/noVNC \
     > /tmp/novnc.log 2>&1 &

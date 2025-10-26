@@ -1,6 +1,19 @@
 # Anthropic Computer Use Demo
 
 > [!NOTE]
+> To reuse the same container from your last session:
+> ```bash
+> # Start the container (if it's not running)
+> docker start computer-use-session
+> 
+> # Attach to the container
+> docker attach computer-use-session
+> 
+> # To detach (leave container running) press Ctrl+P followed by Ctrl+Q
+> # Don't use Ctrl+C as it will stop the container
+> ```
+
+> [!NOTE]
 > Now featuring support for the new Claude 3.7 Sonnet model! Experience enhanced computer use capabilities with our most advanced model yet.
 
 > [!CAUTION]
